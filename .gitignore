@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build and signing artifacts
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Device-specific and personal launcher data must never be committed.
+*.novabackup
+/device-audits/
+/personal/
+/screenshots/
+/config/local/
